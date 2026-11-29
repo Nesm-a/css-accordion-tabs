@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS accordion and tabs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>No JavaScript needed</h1>
+    <h2>Accordion</h2>
+    <details open><summary>What is this?</summary><p>An exercise using the details element and a little CSS.</p></details>
+    <details><summary>Does it work with the keyboard?</summary><p>Yes, summary is focusable and Enter toggles it.</p></details>
+    <details><summary>Why not JavaScript?</summary><p>Less code, fewer bugs.</p></details>
+
+    <h2>Tabs</h2>
+    <div class="tabs">
+      <input type="radio" name="t" id="t1" checked><label for="t1">HTML</label>
+      <input type="radio" name="t" id="t2"><label for="t2">CSS</label>
+      <input type="radio" name="t" id="t3"><label for="t3">JS</label>
+      <div class="panel p1">Structure of the page.</div>
+      <div class="panel p2">Looks of the page.</div>
+      <div class="panel p3">Behavior of the page.</div>
+    </div>
+  </main>
+</body>
+</html>
